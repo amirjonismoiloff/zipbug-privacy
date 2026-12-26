@@ -12,16 +12,17 @@ h1, h2 { line-height: 1.25; } h2 { margin-top: 32px; } a { color: #b3261e; } hr 
 <body>
 <p><a href="#ru" lang="ru">Русская версия</a></p>
 <h1>ZipBug privacy policy</h1>
-<p>Effective date: December 25, 2026</p>
+<p>Effective date: December 26, 2026</p>
 <p>ZipBug creates bug reports for web pages. All processing happens in your browser. The developer does not receive your data: ZipBug has no servers, accounts, analytics or advertising, and it sends no data over the network.</p>
 
 <h2>What ZipBug handles</h2>
 <p>When you create a report, ZipBug reads only the parts you ticked from the current page:</p>
 <ul>
-<li>a screenshot of the visible area;</li>
+<li>a screenshot of the visible area when you create the report and, on sites where you turned recording on or during a full HAR recording, at the moment of an error;</li>
 <li>the page address and title, window and screen size, browser, operating system, language and time zone;</li>
+<li>your actions on the page: what was clicked, which field was changed, which form was submitted and which pages were opened, without the text you typed;</li>
 <li>console errors and warnings;</li>
-<li>network requests: addresses, headers, statuses and timing, and, in a full HAR recording, request and response bodies;</li>
+<li>network requests: addresses, headers, statuses and timing; for failed requests also the data sent and the server response; in a full HAR recording, the bodies of all requests;</li>
 <li>page HTML and applied styles;</li>
 <li>localStorage, sessionStorage and cookies.</li>
 </ul>
@@ -29,19 +30,19 @@ h1, h2 { line-height: 1.25; } h2 { margin-top: 32px; } a { color: #b3261e; } hr 
 
 <h2>When data is recorded</h2>
 <ul>
-<li><b>Sites where you turn recording on.</b> Console errors and request details without bodies are kept so that a report can include errors that happened before you clicked.</li>
-<li><b>Full HAR recording.</b> It starts only when you start it, covers one tab, and stops when you stop it or after 10 minutes.</li>
+<li><b>Sites where you turn recording on.</b> Your actions, console errors and request details are kept so that a report can include what happened before you clicked. The data sent and the server response are kept only for failed requests; for successful ones they are discarded as soon as the request ends.</li>
+<li><b>Full HAR recording.</b> It starts only when you start it, covers one tab, records actions, errors and requests with their bodies, and stops when you stop it or after 10 minutes.</li>
 </ul>
 
 <h2>Where data is stored and for how long</h2>
 <ul>
-<li>Recorded errors and requests stay in browser memory. They are deleted when you close the tab or the browser, or turn recording off for the site. Older entries are replaced as limits are reached.</li>
+<li>Recorded actions, errors, requests and screenshots of errors stay in browser memory. They are deleted when you close the tab or the browser, or turn recording off for the site. Older entries are replaced as limits are reached.</li>
 <li>The finished archive is placed briefly in the extension's local cache, saved to your downloads, and then removed from the cache. The downloaded file stays until you delete it.</li>
 <li>Your settings, your confirmation of the data notice, and the date and version of the first installation are stored in the browser until you remove the extension. A description you are typing is kept in memory until the report is created or the browser is closed.</li>
 </ul>
 
 <h2>Hiding sensitive data</h2>
-<p>By default ZipBug hides recognized passwords, tokens, logins, email addresses and cookie values in the text files of a report. Recognition is not perfect, screenshots are not processed, and you can turn hiding off. Check the archive before you share it.</p>
+<p>By default ZipBug replaces recognized passwords, tokens, street addresses, birth dates, internal server names, private IP addresses and cookie values with *** in the text files of a report. Email addresses, logins, first and last names, phone, passport and card numbers are shown only in part, for example am***@gmail.com. In screenshots, recognized form fields with passwords and personal data are covered; other text in screenshots is not processed. Recognition is not perfect, and you can turn hiding off. Check the archive before you share it.</p>
 
 <h2>Sharing</h2>
 <p>ZipBug does not sell or transfer data to anyone. You alone decide whether to give the archive to somebody.</p>
@@ -56,16 +57,17 @@ h1, h2 { line-height: 1.25; } h2 { margin-top: 32px; } a { color: #b3261e; } hr 
 <hr>
 <div lang="ru" id="ru">
 <h1>Политика конфиденциальности ZipBug</h1>
-<p>Действует с 25 декабря 2026 года</p>
+<p>Действует с 26 декабря 2026 года</p>
 <p>ZipBug создаёт отчёты об ошибках на веб-страницах. Вся обработка происходит в вашем браузере. Разработчик не получает ваши данные: у ZipBug нет серверов, аккаунтов, аналитики и рекламы, и расширение ничего не отправляет по сети.</p>
 
 <h2>Какие данные обрабатываются</h2>
 <p>При создании отчёта ZipBug считывает с текущей страницы только то, что вы отметили:</p>
 <ul>
-<li>снимок видимой части страницы;</li>
+<li>снимок видимой части страницы при создании отчёта, а на сайтах с включённой записью и при записи полного HAR также в момент ошибки;</li>
 <li>адрес и заголовок страницы, размеры окна и экрана, браузер, операционную систему, язык и часовой пояс;</li>
+<li>ваши действия на странице: что нажато, какое поле изменено, какая форма отправлена и какие страницы открыты, без введённого текста;</li>
 <li>ошибки и предупреждения консоли;</li>
-<li>сетевые запросы: адреса, заголовки, статусы и время, а при записи полного HAR также тела запросов и ответов;</li>
+<li>сетевые запросы: адреса, заголовки, статусы и время; для запросов с ошибкой также отправленные данные и ответ сервера; при записи полного HAR тела всех запросов;</li>
 <li>HTML страницы и применённые стили;</li>
 <li>localStorage, sessionStorage и cookies.</li>
 </ul>
@@ -73,19 +75,19 @@ h1, h2 { line-height: 1.25; } h2 { margin-top: 32px; } a { color: #b3261e; } hr 
 
 <h2>Когда ведётся запись</h2>
 <ul>
-<li><b>На сайтах, где вы включили запись.</b> Сохраняются ошибки консоли и сведения о запросах без их тел, чтобы в отчёт попали ошибки, случившиеся до нажатия кнопки.</li>
-<li><b>При записи полного HAR.</b> Она начинается только по вашей команде, охватывает одну вкладку и заканчивается по вашей команде или через 10 минут.</li>
+<li><b>На сайтах, где вы включили запись.</b> Сохраняются ваши действия, ошибки консоли и сведения о запросах, чтобы в отчёт попало то, что случилось до нажатия кнопки. Отправленные данные и ответ сервера сохраняются только для запросов с ошибкой, а для успешных удаляются сразу после завершения запроса.</li>
+<li><b>При записи полного HAR.</b> Она начинается только по вашей команде, охватывает одну вкладку, сохраняет действия, ошибки и запросы с телами и заканчивается по вашей команде или через 10 минут.</li>
 </ul>
 
 <h2>Где и сколько хранятся данные</h2>
 <ul>
-<li>Записанные ошибки и запросы находятся в памяти браузера. Они удаляются, когда вы закрываете вкладку или браузер либо отключаете запись на сайте. При достижении лимита старые записи заменяются новыми.</li>
+<li>Записанные действия, ошибки, запросы и снимки в момент ошибок находятся в памяти браузера. Они удаляются, когда вы закрываете вкладку или браузер либо отключаете запись на сайте. При достижении лимита старые записи заменяются новыми.</li>
 <li>Готовый архив ненадолго помещается в локальный кеш расширения, сохраняется в загрузки и удаляется из кеша. Скачанный файл остаётся, пока вы его не удалите.</li>
 <li>Настройки, подтверждение уведомления о данных, а также дата и версия первой установки хранятся в браузере до удаления расширения. Набираемое описание хранится в памяти до создания отчёта или закрытия браузера.</li>
 </ul>
 
 <h2>Скрытие чувствительных данных</h2>
-<p>По умолчанию ZipBug скрывает в текстовых файлах отчёта распознанные пароли, токены, логины, адреса email и значения cookies. Распознавание не идеально, скриншоты не обрабатываются, а скрытие можно отключить. Проверяйте архив перед отправкой.</p>
+<p>По умолчанию ZipBug заменяет в текстовых файлах отчёта распознанные пароли, токены, улицу и дом, дату рождения, внутренние адреса серверов, частные IP и значения cookies на ***. Адреса email, логины, имена и фамилии, номера телефонов, паспортов и карт показываются только частично, например am***@gmail.com. На скриншотах закрываются распознанные поля форм с паролями и личными данными, остальной текст на них не обрабатывается. Распознавание не идеально, а скрытие можно отключить. Проверяйте архив перед отправкой.</p>
 
 <h2>Передача данных</h2>
 <p>ZipBug никому не продаёт и не передаёт данные. Только вы решаете, отдавать ли кому-то архив.</p>
